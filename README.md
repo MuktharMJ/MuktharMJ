@@ -23,7 +23,7 @@ specialising in Software Product Engineering.
 I enjoy building full-stack applications, exploring applied AI
 and understanding how software systems work under the hood.
 
-- Previously a Frontend Developer Intern at **Venture Launcher**
+- Frontend Developer Intern at **Venture Launcher**
 - Currently building **Checkpoint AI**, a spoiler-free AI gaming companion
 - Exploring AI engineering, backend systems and open source
 - Interested in developer tools and interactive web experiences
